@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #FAFAF8;
+  --bg-surface: #FFFFFF;
+  --bg-plinth: #F3F3F0;
+  --bg-editorial: #E9E4DA;
+  --bg-dark: #222222;
+  --bg-accent: #66745B;
+  --bg-accent-hover: #525E49;
+  --bg-accent-tint: #EEF1EB;
+  --text-primary: #191919;
+  --text-secondary: #858585;
+  --border-default: #EAEAE7;
+  --state-success: #4A6B4E;
+  --state-warning: #B5813B;
+  --state-error: #B84A39;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Manrope', 'Inter', sans-serif;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: var(--bg-accent);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes sole-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, #F3F3F0 25%, #EAEAE7 50%, #F3F3F0 75%);
+  background-size: 200% 100%;
+  animation: sole-shimmer 1.6s ease-in-out infinite;
+}
